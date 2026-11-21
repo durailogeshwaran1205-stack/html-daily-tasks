@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Daily Tasks | My Learning Journey</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .task-card {
+            transition: all 0.3s ease;
+        }
+
+        .task-card:hover {
+            transform: translateY(-6px);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-white min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <h1 class="text-xl font-extrabold">
+                <span class="text-blue-500">HTML</span> Daily Tasks
+            </h1>
+
+            <a href="https://github.com/durailogeshwaran1205-stack/html-daily-tasks"
+               target="_blank"
+               class="bg-white text-black px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-400 transition">
+                GitHub Profile ↗
+            </a>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+
+        <div class="max-w-2xl">
+
+            <p class="text-blue-400 font-semibold mb-4">
+                MY DEVELOPMENT JOURNEY
+            </p>
+
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                Learning HTML,
+                <span class="text-blue-500">One Day</span>
+                at a Time.
+            </h2>
+
+            <p class="text-slate-400 mt-6 leading-7">
+                Welcome to my HTML daily practice portfolio.
+                Explore my daily tasks, projects and learning progress.
+                Every project represents a new step in my frontend development journey.
+            </p>
+
+            <a href="#tasks"
+               class="inline-block mt-8 bg-blue-600 hover:bg-blue-700 px-7 py-3 rounded-lg font-semibold transition">
+                Explore My Tasks ↓
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+    <section class="max-w-7xl mx-auto px-6 pb-14">
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                <p class="text-slate-400 text-sm">Total Tasks</p>
+                <h3 id="totalTasks" class="text-3xl font-bold mt-3">05</h3>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                <p class="text-slate-400 text-sm">Completed Tasks</p>
+                <h3 class="text-3xl font-bold text-green-400 mt-3">05</h3>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+                <p class="text-slate-400 text-sm">Learning Status</p>
+                <h3 class="text-3xl font-bold text-blue-400 mt-3">Active</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Tasks Section -->
+    <section id="tasks" class="max-w-7xl mx-auto px-6 pb-20">
+
+        <div class="flex flex-col md:flex-row justify-between md:items-center gap-5 mb-10">
+
+            <div>
+                <p class="text-blue-400 text-sm font-semibold">MY WORK</p>
+                <h2 class="text-3xl font-bold mt-2">Daily Practice Tasks</h2>
+                <p class="text-slate-400 mt-2">
+                    Select a task to explore the project.
+                </p>
+            </div>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks..."
+                class="bg-slate-900 border border-slate-700 rounded-xl px-5 py-3 outline-none focus:border-blue-500 w-full md:w-72"
+            >
+
+        </div>
+
+        <div id="taskContainer"
+             class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Day 1 -->
+            <div class="task-card bg-slate-900 border border-slate-800 rounded-2xl p-6"
+                 data-name="day 1 html task">
+
+                <div class="flex justify-between items-center">
+                    <span class="text-blue-400 font-bold text-sm">DAY 01</span>
+                    <span class="text-green-400 text-xs">Completed ✓</span>
+                </div>
+
+                <h3 class="text-xl font-bold mt-6">HTML Task 01</h3>
+
+                <p class="text-slate-400 text-sm mt-3 leading-6">
+                    My first HTML practice task and basic webpage development.
+                </p>
+
+                <a href="./HTML_Daily_Tasks/day1_html_task_1/index.html"
+                   class="block text-center bg-blue-600 hover:bg-blue-700 rounded-lg py-3 mt-7 font-semibold transition">
+                    View Project →
+                </a>
+
+            </div>
+
+            <!-- Day 2 -->
+            <div class="task-card bg-slate-900 border border-slate-800 rounded-2xl p-6"
+                 data-name="day 2 html task">
+
+                <div class="flex justify-between items-center">
+                    <span class="text-blue-400 font-bold text-sm">DAY 02</span>
+                    <span class="text-green-400 text-xs">Completed ✓</span>
+                </div>
+
+                <h3 class="text-xl font-bold mt-6">HTML Task 02</h3>
+
+                <p class="text-slate-400 text-sm mt-3 leading-6">
+                    Practicing HTML elements, structure and webpage layouts.
+                </p>
+
+                <a href="./HTML_Daily_Tasks/day2_html_task_2/index.html"
+                   class="block text-center bg-blue-600 hover:bg-blue-700 rounded-lg py-3 mt-7 font-semibold transition">
+                    View Project →
+                </a>
+
+            </div>
+
+            <!-- Day 3 -->
+            <div class="task-card bg-slate-900 border border-slate-800 rounded-2xl p-6"
+                 data-name="day 3 html task">
+
+                <div class="flex justify-between items-center">
+                    <span class="text-blue-400 font-bold text-sm">DAY 03</span>
+                    <span class="text-green-400 text-xs">Completed ✓</span>
+                </div>
+
+                <h3 class="text-xl font-bold mt-6">HTML Task 03</h3>
+
+                <p class="text-slate-400 text-sm mt-3 leading-6">
+                    Improving HTML knowledge through practical development.
+                </p>
+
+                <a href="./HTML_Daily_Tasks/day_3_html_task_3/index.html"
+                   class="block text-center bg-blue-600 hover:bg-blue-700 rounded-lg py-3 mt-7 font-semibold transition">
+                    View Project →
+                </a>
+
+            </div>
+
+            <!-- Day 4 -->
+            <div class="task-card bg-slate-900 border border-slate-800 rounded-2xl p-6"
+                 data-name="day 4 html task">
+
+                <div class="flex justify-between items-center">
+                    <span class="text-blue-400 font-bold text-sm">DAY 04</span>
+                    <span class="text-green-400 text-xs">Completed ✓</span>
+                </div>
+
+                <h3 class="text-xl font-bold mt-6">HTML Task 04</h3>
+
+                <p class="text-slate-400 text-sm mt-3 leading-6">
+                    Exploring more HTML concepts and creating webpages.
+                </p>
+
+                <a href="./HTML_Daily_Tasks/day_4_html_task_4/index.html"
+                   class="block text-center bg-blue-600 hover:bg-blue-700 rounded-lg py-3 mt-7 font-semibold transition">
+                    View Project →
+                </a>
+
+            </div>
+
+            <!-- Day 5 -->
+            <div class="task-card bg-slate-900 border border-blue-500/40 rounded-2xl p-6"
+                 data-name="day 5 html task">
+
+                <div class="flex justify-between items-center">
+                    <span class="text-blue-400 font-bold text-sm">DAY 05</span>
+                    <span class="text-green-400 text-xs">Completed ✓</span>
+                </div>
+
+                <h3 class="text-xl font-bold mt-6">HTML Task 05</h3>
+
+                <p class="text-slate-400 text-sm mt-3 leading-6">
+                    Continuing my frontend development learning journey.
+                </p>
+
+                <a href="./HTML_Daily_Tasks/Day_5/index.html"
+                   class="block text-center bg-blue-600 hover:bg-blue-700 rounded-lg py-3 mt-7 font-semibold transition">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+        <p id="noResults" class="hidden text-center text-slate-400 mt-10">
+            No matching tasks found.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 py-8 text-center">
+
+        <h3 class="font-bold text-lg">
+            Built with <span class="text-blue-500">HTML & Tailwind CSS</span>
+        </h3>
+
+        <p class="text-slate-500 text-sm mt-3">
+            © 2026 Durai Logeshwaran. Keep Learning. Keep Building.
+        </p>
+
+        <a href="https://github.com/durailogeshwaran1205-stack"
+           target="_blank"
+           class="text-blue-400 text-sm inline-block mt-3 hover:underline">
+            Visit My GitHub →
+        </a>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        const searchInput = document.getElementById("searchInput");
+        const cards = document.querySelectorAll(".task-card");
+        const noResults = document.getElementById("noResults");
+
+        searchInput.addEventListener("input", function () {
+
+            const searchValue = this.value.toLowerCase();
+            let visibleCount = 0;
+
+            cards.forEach(function (card) {
+
+                const taskName = card.dataset.name;
+
+                if (taskName.includes(searchValue)) {
+                    card.style.display = "block";
+                    visibleCount++;
+                } else {
+                    card.style.display = "none";
+                }
+
+            });
+
+            noResults.classList.toggle("hidden", visibleCount !== 0);
+
+        });
+
+    </script>
+
+</body>
+</html>
